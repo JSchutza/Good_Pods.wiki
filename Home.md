@@ -7,7 +7,7 @@ Good_Pods is a Goodreads clone but better... (more to come)
   * List of features for the minimum viable product, MVP.
 
 
-# [User Stories and Acceptance Criteria](a)
+# [User Stories and Acceptance Criteria]()
   * List of user stories for each feature and their respective acceptance criteria. 
 
 
@@ -19,7 +19,7 @@ Good_Pods is a Goodreads clone but better... (more to come)
   * API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend. 
 
 
-# [Frontend Routes](a)
+# [Frontend Routes](https://github.com/JSchutza/Good_Pods/wiki/Frontend-Routes)
   * Routes that return an HTML page that the user can interact with. 
 
 
