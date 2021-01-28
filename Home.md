@@ -3,7 +3,7 @@
 Good_Pods is a Goodreads clone but better... (more to come) 
 
 
-[feature list](a)
+[Feature List](https://github.com/JSchutza/Good_Pods/wiki/MVP-Feature-List)
 List of features for the minimum viable product, MVP.
 
 
