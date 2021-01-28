@@ -13,7 +13,7 @@
     
 
 # 5. Pod Status
-     * watched
+     * listened
      * interested in
      * hated
      * loved
