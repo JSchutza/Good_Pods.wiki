@@ -15,7 +15,7 @@ Good_Pods is a Goodreads clone but better... (more to come)
   * Schema here
 
 
-# [API Documentation](a)
+# [API Documentation](https://github.com/JSchutza/Good_Pods/wiki/API-Documentation)
   * API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend. 
 
 
