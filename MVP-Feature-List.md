@@ -27,6 +27,6 @@
   * Allows the user to search by genre 
 
 
-# 8. Bonus --- Friends
-  * Can add and remove friends
+# 8. Bonus --- Tags
+  * Allows the user to filter by their interests
 
