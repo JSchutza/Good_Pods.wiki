@@ -11,7 +11,7 @@ Good_Pods is a Goodreads clone but better... (more to come)
   * List of user stories for each feature and their respective acceptance criteria. 
 
 
-# [Database Schema](a)
+# [Database Schema](https://github.com/JSchutza/Good_Pods/wiki/Database-Schema)
   * Schema here
 
 
