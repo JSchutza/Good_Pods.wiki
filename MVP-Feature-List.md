@@ -28,5 +28,5 @@
 
 
 # 8. Bonus --- Friends
-  * can add and remove friends
+  * Can add and remove friends
 
