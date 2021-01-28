@@ -7,20 +7,20 @@ Good_Pods is a Goodreads clone but better... (more to come)
   * List of features for the minimum viable product, MVP.
 
 
-[user stories and Acceptance criteria](a)
-List of user stories for each feature and their respective acceptance criteria. 
+# [User Stories and Acceptance Criteria](a)
+  * List of user stories for each feature and their respective acceptance criteria. 
 
 
-[Database Schema](a)
-Schema here
+# [Database Schema](a)
+  * Schema here
 
 
-[API documentation](a)
-API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend. 
+# [API Documentation](a)
+  * API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend. 
 
 
-[Frontend Routes](a)
-Routes that return an HTML page that the user can interact with. 
+# [Frontend Routes](a)
+  * Routes that return an HTML page that the user can interact with. 
 
 
 
