@@ -59,27 +59,25 @@
 
   * ### Questions
 * Will the user enter a username and an email address to signup?
-    -
+    - Yes a user will login with an email but will be displayed by a username
 
 * Will we confirm their password during signup?
-    -
+    - Yes 
 
 * What routes should we use for signup?
-    -
+    - We will use /signup for the route
 
 * Where should the user be redirected after signup?
-    -
+    - User will be redirected to their new profile page
 
-* Will we allow OAuth authentication via a third party?
-    -
 
 * What happens if the user with the username or email already exists?
-    -
+    - An error will be displayed to the user and they will be prompted to try again
 
 * What happens if the user enters the wrong password confirmation?
-    -
+    - An error will be displayed to the user and they will be prompted to try again
 
-
+    
 
 * ### Acceptance Criteria
 * Given that I'm a user who has not signed up yet and when I'm on the /signup route
