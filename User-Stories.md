@@ -10,7 +10,7 @@
   - User will login via /login route
 
 * Where should the user be redirected after login?
-    - User will be redirected to their /profile 
+    - User will be redirected to their /profile
 
 * Will we allow OAuth authentication via a third party?
     - Not yet -- maybe in a future story
@@ -22,13 +22,13 @@
     - Display the message "Invalid Login, please try again."
 
 * Should this story include allowing a user to reset their password?
-    - Not yet -- will be implemented in future release 
+    - Not yet -- will be implemented in future release
 
 * Should logging in use session-based or use token-based authentication?
     - We will use session-based auth for now
 
 
-     
+
  * ### Acceptance Criteria
 
 * Given that I'm a logged-out user and when I'm on the /login route
@@ -54,7 +54,12 @@
 
 
 
-# Sign up 
+
+
+
+
+
+# Sign up
  As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access Good_Pods.
 
   * ### Questions
@@ -62,7 +67,7 @@
     - Yes a user will login with an email but will be displayed by a username
 
 * Will we confirm their password during signup?
-    - Yes 
+    - Yes
 
 * What routes should we use for signup?
     - We will use /signup for the route
@@ -77,31 +82,35 @@
 * What happens if the user enters the wrong password confirmation?
     - An error will be displayed to the user and they will be prompted to try again
 
-    
+
 
 * ### Acceptance Criteria
+
 * Given that I'm a user who has not signed up yet and when I'm on the /signup route
-- Then there will be a signup form with an email, username, and password field and a "Sign Up" button to submit the form.
+    - Then there will be a signup form with an email, username, and password field and a "Sign Up" button to submit the form.
 
 
 * When I try to fill out the form with an email or username that already exists with a valid password and press Enter or press the "Sign Up" button
 
-- Then at the top of the form, I will see a red message User with that email or username already exists.
+    - Then at the top of the form, I will see a red message that tells the user that the email or username already exists.
 
 
 * When I try to fill out the form with a password shorter than 6 characters and press Enter or press the "Sign Up" button
 
-- Then at the top of the form, I will see a red message Password must be at least 6 characters long.
+    - Then at the top of the form, I will see a red message that tells the user that the password must be at least 6 characters long.
 
 
 * When I try to fill out the form with a valid email, username, and password and press Enter or press the "Sign Up" button
 
-- Then I will be redirected to the homepage at the / route.
+    - Then I will be redirected to the users profile page at the /profile route.
 
 
 * Given that I am a user that just signed up when I refresh the homepage at the / route
 
-- Then I will still be logged in
+    - Then I will still be logged in
+
+
+
 
 
 
@@ -128,40 +137,37 @@ Then
 
 
 # Pod Feed
-As a
-I want to
-  so that I can
+As a logged-in user, I want to be able to see my own personalized list of favorite / followed podcasts so that I can keep up with my pesonal pod adventures.
 
   * ### Questions
+    
 
-  Will
-  I want to
-  so that I can
 
 * ### Acceptance Criteria
-Given
-When
-Then
+
 
 
 
 
 
 # Your Podcasts
-As a
-I want to
-  so that I can
+As a logged-in user, I want to be able to keep track of and view my currently filiterd podcasts so that I can be organized.
 
   * ### Questions
-
-  Will
-  I want to
-  so that I can
+* Will the users need to sign in to view their shelf?
+	 	 * Yes, in order to view their podcasts the user must log in.
+ * Will we allow users to view other users shelves?
+	 	 * Yes, you can view other user's shelves to discover new podcasts
 
 * ### Acceptance Criteria
-Given
-When
-Then
+
+
+* Given that I am a Logged in user I want to interact with shelves
+	* As a logged-in user I want to be able to view all the podcasts I have, sorted by genre so that I can click on the podcasts to be redirected to that podcast's (podcasts/:id) page
+	* As a User I want to be able to click on every podcast on my shelf to be redirected to the podcast page so that I can Review that podcast, favorite or change that podcast's reviews
+	* As a User I want to be able to view all the podcasts that I have reviewed so that I can can edit or review them
+	* As a User I want to be able to View all the podcasts that I have added a status onto  so that I can Change that podcasts status
+
 
 
 
@@ -170,41 +176,47 @@ Then
 
 
 # Pod Status
-As a
-I want to
-  so that I can
+As a logged-in user, I want to be able to track my media consumption so that I can continue to grow my podcast libary.
 
   * ### Questions
 
-  Will
-  I want to
-  so that I can
+* Question about the next feature?
+	 	 * Answer about the next feature.
+
 
 * ### Acceptance Criteria
-Given
-When
-Then
+
+* Given that I am a Logged in user I want to interact with status
+	* As a User I want to be able to See an icon next to a podcast name that references a status so that I can review the podcasts that I favorited, go back to the ones I am interested in or add a review if I have not already
+	* As a User I want to be able to See all of the podcasts with that I have given that status to so that I can look back on the podcasts that I either liked or was interested in in the past
+
+
 
 
 
 
 
 # Pod Reviews
-As a
-I want to
-  so that I can
+As a logged-in user, I want to be able to view/post reviews on the hottest podcasts so that I can feel amazing.
 
   * ### Questions
 
-  Will
-  I want to
-  so that I can
+
 
 * ### Acceptance Criteria
-Given
-When
-Then
 
+
+
+
+
+## Genres
+### Questions:
+ * Question about the next feature?
+	 	 * Answer about the next feature.
+### Acceptance Criteria:
+* Given that I am a Logged in user I want to interact with genres
+	* As a User I want to be able to see all the podcasts in that genre so that I can Discover new podcasts by genre
+	* As a User I want to be able to favorite a particular genre so that I can Check out only the genres I like
 
 
 
@@ -215,35 +227,34 @@ Then
 
 
 # Bonus --- search by genre
-As a
-I want to
-  so that I can
+As a logged-in user, I want to be able to search all the pods by genre so that I can be an efficient podcast consumer.
 
   * ### Questions
+ * Question about the next feature?
+	 	 * Answer about the next feature.
 
-  Will
-  I want to
-  so that I can
 
 * ### Acceptance Criteria
-Given
-When
-Then
+
+* Given that I am a Logged in user I want to interact with search
+	* As a User I want to be able to Search podcast by name so that I can find podcasts that I have heard of
+	* As a User I want to be able to search for all the podcasts of a genre so that I can Just find podcasts that I am interested in
+
+
+
+
+
 
 
 # Bonus --- Tags
-As a
-I want to
-  so that I can
+As a logged-in user, I want to be able to tag podcasts so that I can come back to them later.
 
   * ### Questions
 
-  Will
-  I want to
-  so that I can
+    * Question about the next feature?
+	 	 * Answer about the next feature.
 
 * ### Acceptance Criteria
-Given
-When
-Then
 
+* Given that I am a Logged in user I want to interact with tags
+	* As a User I want to be able to Add a tag to a podcast so that I can make the subject or interest more clear
