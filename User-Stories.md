@@ -219,8 +219,29 @@ As a logged-in user, I want to be able to view/post reviews on the hottest podca
 
 ## Genres
 ### Questions:
- * Question about the next feature?
-	 	 - Answer about the next feature.
+
+* Will the podcasts on a user's profile page be organized by genre?
+    - Yes, the podcasts on a user's profile page will be organized by genre.
+
+* Will the podcasts on the pod feed be organized by genre?
+    - Yes, the podcasts on the pod feed will be organized by genre.
+
+* Will a user be able to search for podcasts by genre?
+    - Yes, a user will be able to search for podcasts by genre.
+
+* Will there be a separate page for each genre of podcast?
+    - A user will be able to view all podcasts of a specific genre, but each genre will not have it's own separate page.
+
+* Will a user be able to choose a favorite genre?
+    - A user will have podcasts suggested to them based on podcasts they have rated and reviewed.
+
+* Will podcasts be suggested for a user based on their favorite genre's?
+
+
+
+
+
+
 ### Acceptance Criteria:
 * Given that I am a Logged in user I want to interact with genres
 	- As a User I want to be able to see all the podcasts in that genre so that I can Discover new podcasts by genre
